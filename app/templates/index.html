@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="依照地點、語言、專長與服務需求，尋找適合的心理師與諮商所。">
+  <title>心理諮商服務｜尋找心理師</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/search.css') }}">
+  <script defer src="{{ url_for('static', filename='js/search.js') }}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#search-panel">跳至搜尋</a>
+  <header class="header">
+    <a class="brand" href="{{ url_for('pages.index') }}">心理諮商服務</a>
+    <nav aria-label="主要導覽">
+      <a href="{{ url_for('pages.index') }}">首頁</a>
+      <a class="active" href="#search-panel">尋找心理師</a>
+      <a href="#about">關於平台</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title">找到適合你的心理諮商服務</h1>
+      <p>依照地點、語言、專長與服務需求，快速找到適合的心理師與諮商所。</p>
+    </section>
+    <form id="search-panel" class="search-panel" aria-label="心理諮商服務篩選">
+      <div id="filters" class="filters"></div>
+      <div class="search-actions">
+        <div id="selected-items" class="chips" aria-label="目前選擇的條件"></div>
+        <div class="buttons">
+          <button type="button" id="clear" class="secondary">清除條件</button>
+          <button type="submit" id="search-button" class="primary">搜尋</button>
+        </div>
+      </div>
+    </form>
+    <noscript><p>請啟用 JavaScript，以載入篩選選單並搜尋心理師。</p></noscript>
+    <section class="results" aria-labelledby="result-heading" aria-busy="true">
+      <h2 id="result-heading" role="status" aria-live="polite">搜尋中...</h2>
+      <div id="result-message"></div>
+      <div id="result-grid" class="result-grid"></div>
+    </section>
+  </main>
+  <footer id="about">
+    <h2>關於平台</h2>
+    <p>依照你的需求，尋找心理師與諮商所。</p>
+  </footer>
+</body>
+</html>
