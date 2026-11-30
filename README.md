@@ -1,3 +1,9 @@
+## demo影片
+
+https://github.com/user-attachments/assets/36f3185d-a4b3-45f2-a566-59f6233058f0
+
+
+
 # Psychology API
 
 以 Flask、Flask-SQLAlchemy 與 MySQL 實作的 MVC API。
